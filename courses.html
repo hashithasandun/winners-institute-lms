@@ -57,7 +57,7 @@
 
             <div class="nav-actions">
                 <a href="auth.html?mode=login" class="btn btn-login"><i class="fa-solid fa-user"></i> Login</a>
-                <a href="auth.html?mode=register" class="btn btn-register">Register Online</a>
+                <a href="auth.html?mode=register" class="btn btn-primary btn-pulse">Register Online</a>
             </div>
         </div>
     </nav>
@@ -70,9 +70,30 @@
                 <p>Tailored curriculum for Sri Lankan Ordinary Level and Advanced Level students.</p>
             </div>
 
-            <div class="course-tabs text-center">
-                <button class="tab-btn active" onclick="filterCourses('ol', event)">Ordinary Level (O/L)</button>
-                <button class="tab-btn" onclick="filterCourses('al', event)">Advanced Level (A/L)</button>
+            <div class="course-tabs text-center" style="flex-wrap: wrap;">
+                <button class="tab-btn active" onclick="filterCourses('grade6', event)">Grade 6</button>
+                <button class="tab-btn" onclick="filterCourses('grade7', event)">Grade 7</button>
+                <button class="tab-btn" onclick="filterCourses('grade8', event)">Grade 8</button>
+                <button class="tab-btn" onclick="filterCourses('grade9', event)">Grade 9</button>
+                <button class="tab-btn" onclick="filterCourses('grade10', event)">Grade 10</button>
+                <button class="tab-btn" onclick="filterCourses('grade11', event)">Grade 11</button>
+                <button class="tab-btn" onclick="filterCourses('al', event)">A/L</button>
+            </div>
+
+            <div id="subjectFilterContainer" class="text-center" style="margin-bottom: 2rem; display: flex; justify-content: center; gap: 1rem; align-items: center;">
+                <label for="subjectSelect" style="font-weight: 600;">Subject:</label>
+                <select id="subjectSelect" style="padding: 0.5rem 1rem; border-radius: 8px; border: 1px solid var(--border-color); outline: none; min-width: 200px;" onchange="applySubjectFilter()">
+                    <option value="all">All Subjects</option>
+                    <option value="math">Mathematics</option>
+                    <option value="science">Science</option>
+                    <option value="english">English</option>
+                    <option value="sinhala">Sinhala</option>
+                    <option value="history">History</option>
+                    <option value="buddhism">Buddhism</option>
+                    <option value="tamil">Tamil</option>
+                    <option value="ict">ICT</option>
+                    <option value="business">Business Studies</option>
+                </select>
             </div>
 
             <div class="courses-grid" id="coursesGrid">

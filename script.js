@@ -1,24 +1,80 @@
 // Data
-const courses = [
-    // O/L Courses
-    { id: 1, level: 'ol', title: 'Mathematics (O/L)', teacher: 'Menaka Aroshan', price: 'Rs. 2,000/mo', icon: 'fa-calculator', color: '#3042A2' },
-    { id: 2, level: 'ol', title: 'Science (O/L)', teacher: 'Menaka Aroshan', price: 'Rs. 2,000/mo', icon: 'fa-flask', color: '#E87A31' },
-    { id: 3, level: 'ol', title: 'English (O/L)', teacher: 'Dasun Mandalawatthe', price: 'Rs. 1,500/mo', icon: 'fa-language', color: '#4A5CBF' },
-    { id: 4, level: 'ol', title: 'Sinhala (O/L)', teacher: 'Akila Hamuduruwo', price: 'Rs. 1,500/mo', icon: 'fa-om', color: '#CF6824' },
-    
-    // A/L Courses
-    { id: 5, level: 'al', title: 'ICT (A/L)', teacher: 'M.D.M. Pushpakuara', price: 'Rs. 3,500/mo', icon: 'fa-laptop-code', color: '#3042A2' },
-    { id: 6, level: 'al', title: 'Engineering Tech (A/L)', teacher: 'Sulakshana Baduge', price: 'Rs. 3,500/mo', icon: 'fa-gear', color: '#E87A31' },
-    { id: 7, level: 'al', title: 'Combined Mathematics (A/L)', teacher: 'Menaka Aroshan', price: 'Rs. 3,500/mo', icon: 'fa-square-root-variable', color: '#4A5CBF' },
-    { id: 8, level: 'al', title: 'Business Studies (A/L)', teacher: 'Amila Rathnayake', price: 'Rs. 2,500/mo', icon: 'fa-briefcase', color: '#CF6824' }
+const primaryGrades = ['grade6', 'grade7', 'grade8', 'grade9'];
+const olGrades = ['grade10', 'grade11'];
+const gradeNames = {'grade6':'Grade 6', 'grade7':'Grade 7', 'grade8':'Grade 8', 'grade9':'Grade 9', 'grade10':'Grade 10', 'grade11':'Grade 11', 'al': 'A/L'};
+
+const commonSubjects = [
+    { id: 'math', name: 'Mathematics', icon: 'fa-calculator', color: '#3042A2', teacher: 'Menaka Aroshan', price: 'Rs. 1,500/mo' },
+    { id: 'science', name: 'Science', icon: 'fa-flask', color: '#E87A31', teacher: 'Kamal Perera', price: 'Rs. 1,500/mo' },
+    { id: 'english', name: 'English', icon: 'fa-language', color: '#4A5CBF', teacher: 'Dasun Mandalawatthe', price: 'Rs. 1,500/mo' },
+    { id: 'sinhala', name: 'Sinhala', icon: 'fa-om', color: '#CF6824', teacher: 'Akila Hamuduruwo', price: 'Rs. 1,000/mo' },
 ];
+
+const primarySpecific = [
+    { id: 'history', name: 'History', icon: 'fa-monument', color: '#8B4513', teacher: 'Nimal Sir', price: 'Rs. 1,000/mo' },
+    { id: 'buddhism', name: 'Buddhism', icon: 'fa-dharmachakra', color: '#FFD700', teacher: 'Ven. Rahula Thero', price: 'Rs. 1,000/mo' },
+    { id: 'tamil', name: 'Tamil', icon: 'fa-spell-check', color: '#FF69B4', teacher: 'Sivakumaran Sir', price: 'Rs. 1,000/mo' }
+];
+
+const olSpecific = [
+    { id: 'ict', name: 'ICT', icon: 'fa-laptop-code', color: '#10B981', teacher: 'M.D.M. Pushpakuara', price: 'Rs. 2,000/mo' },
+    { id: 'business', name: 'Business Studies', icon: 'fa-briefcase', color: '#CF6824', teacher: 'Amila Rathnayake', price: 'Rs. 2,500/mo' }
+];
+
+let courses = [];
+
+// Generate primary grade courses
+primaryGrades.forEach(g => {
+    [...commonSubjects, ...primarySpecific].forEach(sub => {
+        courses.push({
+            id: `${g}_${sub.id}`,
+            level: g,
+            subject: sub.id,
+            title: `${sub.name} (${gradeNames[g]})`,
+            teacher: sub.teacher,
+            price: sub.price,
+            icon: sub.icon,
+            color: sub.color,
+            badge: gradeNames[g]
+        });
+    });
+});
+
+// Generate O/L courses
+olGrades.forEach(g => {
+    [...commonSubjects, ...olSpecific].forEach(sub => {
+        courses.push({
+            id: `${g}_${sub.id}`,
+            level: g,
+            subject: sub.id,
+            title: `${sub.name} (${gradeNames[g]})`,
+            teacher: sub.teacher,
+            price: sub.price,
+            icon: sub.icon,
+            color: sub.color,
+            badge: gradeNames[g]
+        });
+    });
+});
+
+// A/L Courses
+courses.push(
+    { id: 'al_ict', level: 'al', subject: 'ict', title: 'ICT (A/L)', teacher: 'M.D.M. Pushpakuara', price: 'Rs. 3,500/mo', icon: 'fa-laptop-code', color: '#3042A2', badge: 'A/L' },
+    { id: 'al_eng', level: 'al', subject: 'science', title: 'Engineering Tech (A/L)', teacher: 'Sulakshana Baduge', price: 'Rs. 3,500/mo', icon: 'fa-gear', color: '#E87A31', badge: 'A/L' },
+    { id: 'al_math', level: 'al', subject: 'math', title: 'Combined Mathematics (A/L)', teacher: 'Menaka Aroshan', price: 'Rs. 3,500/mo', icon: 'fa-square-root-variable', color: '#4A5CBF', badge: 'A/L' },
+    { id: 'al_biz', level: 'al', subject: 'business', title: 'Business Studies (A/L)', teacher: 'Amila Rathnayake', price: 'Rs. 2,500/mo', icon: 'fa-briefcase', color: '#CF6824', badge: 'A/L' }
+);
+
+// State
+let currentLevel = 'grade6';
+let currentSubject = 'all';
 
 // Document Ready
 document.addEventListener('DOMContentLoaded', () => {
-    // Initial Render - load O/L courses by default
+    // Initial Render - load Grade 6 courses by default
     const grid = document.getElementById('coursesGrid');
     if(grid) {
-        renderCourses('ol');
+        renderCourses();
     }
     
     // Navbar scroll effect
@@ -43,12 +99,21 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // Render Courses
-function renderCourses(level) {
+function renderCourses() {
     const grid = document.getElementById('coursesGrid');
     if(!grid) return;
     grid.innerHTML = '';
     
-    const filteredCourses = courses.filter(course => course.level === level);
+    const filteredCourses = courses.filter(course => {
+        const matchLevel = course.level === currentLevel;
+        const matchSubject = currentSubject === 'all' || course.subject === currentSubject;
+        return matchLevel && matchSubject;
+    });
+    
+    if (filteredCourses.length === 0) {
+        grid.innerHTML = '<div style="grid-column: 1/-1; text-align: center; padding: 2rem; color: var(--text-muted); font-size: 1.2rem;">No subjects found for this selection.</div>';
+        return;
+    }
     
     filteredCourses.forEach(course => {
         const card = document.createElement('div');
@@ -56,7 +121,6 @@ function renderCourses(level) {
         card.innerHTML = `
             <div class="course-img" style="background-color: ${course.color}15; color: ${course.color}">
                 <i class="fa-solid ${course.icon}"></i>
-                
             </div>
             <div class="course-content">
                 <h3>${course.title}</h3>
@@ -66,14 +130,14 @@ function renderCourses(level) {
                 </div>
                 <div class="course-footer">
                     <span class="course-price">${course.price}</span>
-                    <button class="btn btn-primary" style="padding: 0.5rem 1rem;">Enroll Now</button>
+                    <button class="btn btn-primary btn-pulse" style="padding: 0.5rem 1rem;">Enroll Now</button>
                 </div>
             </div>
         `;
         // To append badge safely, we use position absolute inside course-img
         const badge = document.createElement('span');
         badge.className = 'ol-badge';
-        badge.innerText = level === 'ol' ? 'O/L' : 'A/L';
+        badge.innerText = course.badge;
         card.querySelector('.course-img').appendChild(badge);
         
         grid.appendChild(card);
@@ -82,6 +146,7 @@ function renderCourses(level) {
 
 // Tab Switching
 function filterCourses(level, event) {
+    currentLevel = level;
     // Update active button
     const buttons = document.querySelectorAll('.tab-btn');
     buttons.forEach(btn => btn.classList.remove('active'));
@@ -89,16 +154,33 @@ function filterCourses(level, event) {
         event.target.classList.add('active');
     }
     
-    // Add fade out effect
+    // Reset subject filter or apply current one
     const grid = document.getElementById('coursesGrid');
     if(!grid) return;
     grid.style.opacity = '0';
     
     setTimeout(() => {
-        renderCourses(level);
+        renderCourses();
         grid.style.transition = 'opacity 0.3s ease-in';
         grid.style.opacity = '1';
     }, 200);
+}
+
+// Subject Filtering
+function applySubjectFilter() {
+    const select = document.getElementById('subjectSelect');
+    if(select) {
+        currentSubject = select.value;
+        const grid = document.getElementById('coursesGrid');
+        if(!grid) return;
+        grid.style.opacity = '0';
+        
+        setTimeout(() => {
+            renderCourses();
+            grid.style.transition = 'opacity 0.3s ease-in';
+            grid.style.opacity = '1';
+        }, 200);
+    }
 }
 
 // Modal Functions
@@ -216,3 +298,13 @@ function populateDashboard() {
         </div>
     `;
 }
+
+window.onload = () => {
+    const body = document.querySelector('body');
+    body.style.opacity = '0';
+    body.style.transition = 'opacity 0.6s ease-in-out';
+    
+    setTimeout(() => {
+        body.style.opacity = '1';
+    }, 100);
+};
