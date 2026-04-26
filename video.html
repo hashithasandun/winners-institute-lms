@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winners Educational Institute - Video Lesson</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar (Dashboard State) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="new_logo.png" alt="Winners Logo" class="brand-logo"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block'">
+                <span class="logo-text" style="display:none;"><i class="fa-solid fa-graduation-cap"></i>
+                    Winners<span>LMS</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="courses.html">Browse Courses</a></li>
+            </ul>
+            <div class="nav-auth">
+                <div style="display: flex; align-items: center; gap: 1rem; cursor: pointer;">
+                    <div style="text-align: right;">
+                        <div style="font-weight: 600; font-size: 0.875rem;">Student Name</div>
+                        <div style="font-size: 0.75rem; color: var(--text-muted);">View Profile</div>
+                    </div>
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--primary-color); color: white; display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                        S
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Video Class / Material View -->
+    <section id="videoView" class="video-view" style="padding-top: 120px; min-height: 80vh;">
+        <div class="view-header">
+            <a href="dashboard.html" class="btn btn-outline" style="text-decoration: none;"><i class="fa-solid fa-arrow-left"></i> Back to Dashboard</a>
+            <h2>Mathematics (O/L) - Lesson 4: Algebra</h2>
+        </div>
+        <div class="video-container">
+            <!-- Simulated Video Player -->
+            <div class="video-player">
+                <i class="fa-solid fa-play fa-4x text-primary" style="opacity: 0.8; cursor: pointer;"></i>
+            </div>
+            <div class="video-sidebar glass-card"
+                style="padding: 1.5rem; border-radius: 16px; background: var(--bg-card); border: 1px solid var(--border-color);">
+                <h3 style="margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border-color);">
+                    Course Materials</h3>
+                <ul class="materials-list">
+                    <li><i class="fa-solid fa-file-pdf"></i> Lesson 4 Notes <a href="#" class="btn btn-outline"
+                            style="padding: 0.25rem 0.5rem; font-size: 0.75rem;">Download</a></li>
+                    <li><i class="fa-solid fa-file-pdf"></i> Model Paper <a href="#" class="btn btn-outline"
+                            style="padding: 0.25rem 0.5rem; font-size: 0.75rem;">Download</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content" id="contact">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img src="new_logo.png" alt="Winners Logo" class="brand-logo footer-logo"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block'">
+                    <span class="logo-text" style="display:none;"><i class="fa-solid fa-graduation-cap"></i>
+                        Winners</span>
+                </a>
+                <p>Excellence in Physical and Online Education in Sri Lanka.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Winners Educational Institute. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winners Educational Institute - Authentication</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .auth-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 120px 20px 80px 20px;
+            background: linear-gradient(135deg,rgba(48,66,162,0.05) 0%,rgba(232,122,49,0.05) 100%);
+        }
+        .auth-container {
+            width: 100%;
+            max-width: 450px;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="new_logo.png" alt="Winners Logo" class="brand-logo"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block'">
+                <span class="logo-text" style="display:none;"><i class="fa-solid fa-graduation-cap"></i>
+                    Winners<span>LMS</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Authentication Container -->
+    <section class="auth-page">
+        <div class="auth-container glass-effect">
+            <div id="loginForm" class="auth-form">
+                <h2>Welcome Back</h2>
+                <form onsubmit="handleAuthSubmit(event)">
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn btn-primary full-width">Log In</button>
+                </form>
+                <p class="auth-switch">Don't have an account? <a href="#" onclick="switchAuthMode('register'); return false;">Sign up</a></p>
+            </div>
+            
+            <div id="registerForm" class="auth-form hidden">
+                <h2>Create Account</h2>
+                <form onsubmit="handleAuthSubmit(event)">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <select required>
+                        <option value="" disabled selected>Select Level</option>
+                        <option value="ol">Ordinary Level (O/L)</option>
+                        <option value="al">Advanced Level (A/L)</option>
+                    </select>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn btn-primary full-width">Sign Up</button>
+                </form>
+                <p class="auth-switch">Already have an account? <a href="#" onclick="switchAuthMode('login'); return false;">Log in</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Winners Educational Institute. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Inline script to handle auth mode URL param and logic
+        function switchAuthMode(mode) {
+            if (mode === 'login') {
+                document.getElementById('loginForm').classList.remove('hidden');
+                document.getElementById('registerForm').classList.add('hidden');
+            } else {
+                document.getElementById('loginForm').classList.add('hidden');
+                document.getElementById('registerForm').classList.remove('hidden');
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const mode = urlParams.get('mode');
+            if(mode === 'register') {
+                switchAuthMode('register');
+            } else {
+                switchAuthMode('login');
+            }
+        });
+
+        function handleAuthSubmit(event) {
+            event.preventDefault();
+            const btn = event.target.querySelector('button[type="submit"]');
+            if(!btn) return;
+            
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> Processing...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                // Redirect user to dashboard
+                window.location.href = 'dashboard.html';
+            }, 1000);
+        }
+    </script>
+</body>
+
+</html>

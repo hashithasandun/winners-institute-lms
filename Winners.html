@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winners Educational Institute - Shaping Lives, Creating Futures</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Top Bar (esoft style) -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-contact">
+                <span><i class="fa-solid fa-phone"></i> +94 112 345 678</span>
+                <span><i class="fa-solid fa-envelope"></i> info@winnersinstitute.lk</span>
+            </div>
+            <div class="top-links">
+                <a href="#">Payments</a>
+                <a href="dashboard.html">Students Portal</a>
+                <a href="#">Alumni</a>
+                <a href="#">Merch Store</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <nav class="main-nav">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="new_logo.png" alt="Winners Logo" class="brand-logo"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block'">
+                <span class="logo-text" style="display:none;"><i class="fa-solid fa-graduation-cap"></i>
+                    Winners<span>LMS</span></span>
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li class="dropdown">
+                    <a href="courses.html">Programmes <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="courses.html?level=ol">Ordinary Level (O/L)</a></li>
+                        <li><a href="courses.html?level=al">Advanced Level (A/L)</a></li>
+                        <li><a href="courses.html?level=it">IT Diplomas</a></li>
+                    </ul>
+                </li>
+                <li><a href="#divisions">Streams</a></li>
+                <li><a href="#news">News & Events</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="auth.html?mode=login" class="btn btn-login"><i class="fa-solid fa-user"></i> Login</a>
+                <a href="auth.html?mode=register" class="btn btn-register">Register Online</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container hero-content">
+            <span class="hero-subtitle">Winners Educational Institute</span>
+            <h1>Shaping Lives, <br><span class="highlight">Creating Futures</span></h1>
+            <p>Sri Lanka's Premier Destination for O/L and A/L Tuition Excellence. Empowering students to chart their
+                path to success through traditional excellence and digital innovation.</p>
+            <div class="hero-buttons">
+                <a href="courses.html" class="btn btn-register btn-large">Explore Programmes</a>
+                <a href="#about" class="btn btn-outline-white btn-large">About Us <i
+                        class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Strength Banner -->
+    <section class="strength-banner">
+        <div class="container strength-grid">
+            <div class="strength-item">
+                <i class="fa-solid fa-award text-secondary"></i>
+                <div class="strength-stats">
+                    <h2>20+</h2>
+                    <p>Years of Excellence</p>
+                </div>
+            </div>
+            <div class="strength-item">
+                <i class="fa-solid fa-location-dot text-secondary"></i>
+                <div class="strength-stats">
+                    <h2>40+</h2>
+                    <p>Branches Islandwide</p>
+                </div>
+            </div>
+            <div class="strength-item">
+                <i class="fa-solid fa-chalkboard-user text-secondary"></i>
+                <div class="strength-stats">
+                    <h2>150+</h2>
+                    <p>Expert Tutors</p>
+                </div>
+            </div>
+            <div class="strength-item">
+                <i class="fa-solid fa-user-graduate text-secondary"></i>
+                <div class="strength-stats">
+                    <h2>30,000+</h2>
+                    <p>Annual Students</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Welcome / Vision Section -->
+    <section id="about" class="welcome-section section-padding">
+        <div class="container welcome-grid">
+            <div class="welcome-text">
+                <span class="section-badge">Welcome to Winners</span>
+                <h2>Sri Lanka's Premier Destination for <span class="text-primary">Educational Excellence!</span></h2>
+                <p>Established with a commitment to shaping futures, we offer a diverse range of programs spanning all
+                    major Advanced Level streams (Science, Commerce, Arts, Technology) and comprehensive Ordinary Level
+                    coverage.</p>
+
+                <div class="vision-box">
+                    <i class="fa-solid fa-eye text-primary fa-2x"></i>
+                    <div>
+                        <h3>Our Vision</h3>
+                        <p>To emerge as the most sought-after education partner in the nation by making a meaningful
+                            contribution towards building a knowledgeable society.</p>
+                    </div>
+                </div>
+                <a href="#" class="btn btn-outline mt-3">Read More</a>
+            </div>
+            <div class="welcome-image">
+                <div class="image-wrapper"
+                    style="width: 100%; height: 400px; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                    <img src="welcome-image.jpg" alt="Welcome to Winners Campus"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divisions / Streams (esoft: "Our Schools") -->
+    <section id="divisions" class="divisions-section section-padding bg-light">
+        <div class="container">
+            <div class="section-title text-center">
+                <span class="section-badge">Academic Streams</span>
+                <h2>Our <span class="text-primary">Divisions</span></h2>
+                <p>A gateway to a world of endless possibilities. Your journey to unparalleled excellence begins here!
+                </p>
+            </div>
+
+            <div class="divisions-grid">
+                <!-- Division Card 1 -->
+                <a href="courses.html?stream=science" class="division-card">
+                    <div class="div-icon"><i class="fa-solid fa-flask"></i></div>
+                    <h3>G.C.E A/L Science Stream</h3>
+                    <p>Biology, Combined Maths, Physics, Chemistry & Agriculture</p>
+                    <span class="div-link">View Subjects <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+
+                <!-- Division Card 2 -->
+                <a href="courses.html?stream=commerce" class="division-card">
+                    <div class="div-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>G.C.E A/L Commerce Stream</h3>
+                    <p>Accounting, Business Studies, Economics, IT</p>
+                    <span class="div-link">View Subjects <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+
+                <!-- Division Card 3 -->
+                <a href="courses.html?stream=arts" class="division-card">
+                    <div class="div-icon"><i class="fa-solid fa-palette"></i></div>
+                    <h3>G.C.E A/L Arts Stream</h3>
+                    <p>Languages, History, Logic, Geography, Political Science</p>
+                    <span class="div-link">View Subjects <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+
+                <!-- Division Card 4 -->
+                <a href="courses.html?stream=technology" class="division-card">
+                    <div class="div-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>G.C.E A/L Technology Stream</h3>
+                    <p>Engineering Tech, Bio Systems Tech, SFT</p>
+                    <span class="div-link">View Subjects <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+
+                <!-- Division Card 5 -->
+                <a href="courses.html?level=ol" class="division-card highlight-card">
+                    <div class="div-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <h3>G.C.E Ordinary Level</h3>
+                    <p>Comprehensive coverage of all 9 mandatory and optional subjects.</p>
+                    <span class="div-link">Explore O/L <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+
+                <!-- Division Card 6 -->
+                <a href="#" class="division-card">
+                    <div class="div-icon"><i class="fa-solid fa-language"></i></div>
+                    <h3>Language & ICT Diplomas</h3>
+                    <p>English, Spoken English, Python, Web Development</p>
+                    <span class="div-link">View Courses <i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="courses.html" class="btn btn-primary btn-large">View All Programmes</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News -->
+    <section id="news" class="news-section section-padding">
+        <div class="container">
+            <div class="section-title text-center">
+                <span class="section-badge">Stay Updated</span>
+                <h2>Latest <span class="text-primary">News & Events</span></h2>
+            </div>
+
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-img" style="background: #e5e7eb; height: 200px;"></div>
+                    <div class="news-content">
+                        <span class="news-date">April 15, 2026</span>
+                        <h3>Winners Awards Ceremony 2026</h3>
+                        <p>A distinguished occasion dedicated to honoring the exceptional achievements of our Island
+                            Ranking students.</p>
+                        <a href="#" class="read-more">Discover Details</a>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-img" style="background: #e5e7eb; height: 200px;"></div>
+                    <div class="news-content">
+                        <span class="news-date">March 28, 2026</span>
+                        <h3>New Batch Intakes for 2028 A/L</h3>
+                        <p>Registrations are now open for the 2028 A/L theory classes across all streams in all
+                            island-wide branches.</p>
+                        <a href="#" class="read-more">Discover Details</a>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-img" style="background: #e5e7eb; height: 200px;"></div>
+                    <div class="news-content">
+                        <span class="news-date">May 10, 2026</span>
+                        <h3>Winners Educational Tour</h3>
+                        <p>Explore the educational tour organized for our bio-science and agriculture stream students.
+                        </p>
+                        <a href="#" class="read-more">Discover Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mega Footer (esoft style) -->
+    <footer class="mega-footer">
+        <div class="container footer-grid">
+            <!-- Brand Column -->
+            <div class="footer-col brand-col">
+                <img src="new_logo.png" alt="Winners Logo" class="footer-logo" onerror="this.style.display='none'">
+                <h3 style="color:white; margin-bottom:1rem;"
+                    onerror="this.style.display='block'; this.previousElementSibling.style.display='none'">Winners
+                    Institute</h3>
+                <p>Concept, Design & Development dedicated to shaping the future of Sri Lankan Education. Sri Lanka's
+                    largest private tuition network.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="dashboard.html">Student Life</a></li>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#about">Careers</a></li>
+                    <li><a href="#news">News & Events</a></li>
+                </ul>
+            </div>
+
+            <!-- Important Links -->
+            <div class="footer-col">
+                <h4>IMPORTANT LINKS</h4>
+                <ul>
+                    <li><a href="courses.html">Programmes</a></li>
+                    <li><a href="#divisions">Streams & Divisions</a></li>
+                    <li><a href="#">Past Papers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Payment Policy</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-col contact-col">
+                <h4>CONTACT US</h4>
+                <ul>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <a href="tel:+94117572572">+94 112 345 678</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <a href="mailto:info@winnersinstitute.lk">info@winnersinstitute.lk</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Head Office<br>Winners Educational Campus<br>No.03, High Level Road, Colombo 6<br>Sri
+                            Lanka.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>Copyright &copy; 2026 Winners Educational Institute - All Right Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

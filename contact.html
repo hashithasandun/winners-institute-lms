@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Winners Educational Institute</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-top: 3rem;
+        }
+        .contact-form {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            font-family: inherit;
+        }
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(48,66,162,0.1);
+        }
+        .contact-details h3 {
+            margin-bottom: 1.5rem;
+        }
+        .contact-info-card {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+        }
+        @media (max-width: 768px) {
+            .contact-content { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-contact">
+                <span><i class="fa-solid fa-phone"></i> 070 142 1212 / 070 148 1212</span>
+                <span><i class="fa-solid fa-envelope"></i> menakaaroshan93@gmail.com</span>
+            </div>
+            <div class="top-links">
+                <a href="#">Payments</a>
+                <a href="dashboard.html">Students Portal</a>
+                <a href="#">Alumni</a>
+                <a href="#">Merch Store</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <nav class="main-nav">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="new_logo.png" alt="Winners Logo" class="brand-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block'">
+                <span class="logo-text" style="display:none;"><i class="fa-solid fa-graduation-cap"></i> Winners<span>LMS</span></span>
+            </a>
+
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="courses.html">Programmes <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="courses.html?level=ol">Ordinary Level (O/L)</a></li>
+                        <li><a href="courses.html?level=al">Advanced Level (A/L)</a></li>
+                        <li><a href="courses.html?level=it">IT Diplomas</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#divisions">Streams</a></li>
+                <li><a href="index.html#news">News & Events</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="auth.html?mode=login" class="btn btn-login"><i class="fa-solid fa-user"></i> Login</a>
+                <a href="auth.html?mode=register" class="btn btn-register">Register Online</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-color: var(--primary-color); color: white; padding: 4rem 0; text-align: center;">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p style="color: #cbd5e1; max-width: 600px; margin: 0 auto;">Have a question about our courses or enrollments? Reach out to our dedicated support team today.</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="section-padding bg-light">
+        <div class="container contact-content">
+            <div class="contact-details">
+                <h3>Get in Touch</h3>
+                <p>We are available 6 days a week to answer your inquiries and assist you with course enrollments.</p>
+                
+                <div class="contact-info-card">
+                    <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div>
+                        <h4 style="margin-bottom: 5px;">Headquarters Address</h4>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Winners Education Center<br>Meegoda<br>Sri Lanka.</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div>
+                        <h4 style="margin-bottom: 5px;">Phone Support</h4>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">070 142 1212<br>070 148 1212</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div>
+                        <h4 style="margin-bottom: 5px;">Email Desk</h4>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">menakaaroshan93@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3 style="margin-bottom: 1.5rem;">Send Us a Message</h3>
+                <form onsubmit="event.preventDefault(); alert('Message sent successfully! We will contact you soon.');">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Inquiry Subject</label>
+                        <select id="subject" class="form-control" style="width:100%; padding:0.75rem 1rem; border:1px solid var(--border-color); border-radius:8px;" required>
+                            <option value="" disabled selected>Select a subject...</option>
+                            <option value="admission">New Admissions</option>
+                            <option value="fees">Payments & Fees</option>
+                            <option value="technical">LMS Technical Issue</option>
+                            <option value="other">Other Inquiry</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" rows="4" placeholder="How can we help you?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mega Footer -->
+    <footer class="mega-footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <img src="new_logo.png" alt="Winners Logo" class="footer-logo" onerror="this.style.display='none'">
+                <h3 style="color:white; margin-bottom:1rem;" onerror="this.style.display='block'; this.previousElementSibling.style.display='none'">Winners Institute</h3>
+                <p>Concept, Design & Development dedicated to shaping the future of Sri Lankan Education. Sri Lanka's largest private tuition network.</p>
+            </div>
+            <div class="footer-col">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="dashboard.html">Student Life</a></li>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>IMPORTANT LINKS</h4>
+                <ul>
+                    <li><a href="courses.html">Programmes</a></li>
+                    <li><a href="index.html#divisions">Streams & Divisions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-col">
+                <h4>CONTACT US</h4>
+                <ul>
+                    <li><i class="fa-solid fa-phone"></i><a href="tel:+94701421212">070 142 1212 / 070 148 1212</a></li>
+                    <li><i class="fa-solid fa-envelope"></i><a href="mailto:menakaaroshan93@gmail.com">menakaaroshan93@gmail.com</a></li>
+                    <li><i class="fa-solid fa-location-dot"></i><span>Winners Education Center<br>Meegoda, Sri Lanka.</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container"><p>Copyright &copy; 2026 Winners Educational Institute - All Right Reserved.</p></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

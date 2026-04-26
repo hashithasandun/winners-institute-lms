@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winners Educational Institute - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar (Dashboard State) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="new_logo.png" alt="Winners Logo" class="brand-logo"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block'">
+                <span class="logo-text" style="display:none;"><i class="fa-solid fa-graduation-cap"></i>
+                    Winners<span>LMS</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="courses.html">Browse Courses</a></li>
+            </ul>
+            <div class="nav-auth">
+                <div style="display: flex; align-items: center; gap: 1rem; cursor: pointer;">
+                    <div style="text-align: right;">
+                        <div style="font-weight: 600; font-size: 0.875rem;">Student Name</div>
+                        <div style="font-size: 0.75rem; color: var(--text-muted);">View Profile</div>
+                    </div>
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--primary-color); color: white; display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                        S
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Student Dashboard -->
+    <section id="dashboard" class="dashboard" style="padding-top: 120px; min-height: 80vh;">
+        <div class="section-header">
+            <h2>Welcome back, Student!</h2>
+            <p>Your online learning journey with Winners.</p>
+        </div>
+        <div class="dashboard-grid">
+            <div class="dashboard-card enrolled-courses">
+                <h3>My Enrolled Courses</h3>
+                <div class="enrolled-list" id="enrolledList">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+            <div class="dashboard-card progress-overview">
+                <h3>Overall Progress</h3>
+                <div class="progress-circle">
+                    <span>65%</span>
+                </div>
+                <div class="progress-stats text-center">
+                    <p style="margin-bottom: 0.5rem; color: #10B981; font-weight: 600;"><i
+                            class="fa-solid fa-check-circle"></i> Completed: 12 Lessons</p>
+                    <p style="margin-bottom: 0; color: var(--primary-color); font-weight: 600;"><i
+                            class="fa-solid fa-clock"></i> Pending: 5 Lessons</p>
+                </div>
+                <button class="btn btn-outline full-width" style="margin-top: 2rem;" onclick="window.location.href='video.html'">Continue
+                    Learning</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content" id="contact">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img src="new_logo.png" alt="Winners Logo" class="brand-logo footer-logo"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block'">
+                    <span class="logo-text" style="display:none;"><i class="fa-solid fa-graduation-cap"></i>
+                        Winners</span>
+                </a>
+                <p>Excellence in Physical and Online Education in Sri Lanka.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">O/L Subjects</a></li>
+                    <li><a href="courses.html">A/L Subjects</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fa-solid fa-phone"></i> +94 112 345 678</p>
+                <p><i class="fa-solid fa-envelope"></i> info@winnersinstitute.lk</p>
+                <p><i class="fa-solid fa-location-dot"></i> Colombo, Sri Lanka</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Winners Educational Institute. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Manually trigger dashboard population for this page
+        document.addEventListener('DOMContentLoaded', () => {
+            if(typeof populateDashboard === 'function') {
+                populateDashboard();
+            }
+        });
+    </script>
+</body>
+
+</html>

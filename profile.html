@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Winners Educational Institute</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Top Bar (Dashboard State) -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-contact">
+                <span><i class="fa-solid fa-phone"></i> +94 112 345 678</span>
+                <span><i class="fa-solid fa-envelope"></i> student.support@winnersinstitute.lk</span>
+            </div>
+            <div class="top-links">
+                <a href="#">Payments Portal</a>
+                <a href="dashboard.html">My Dashboard</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navbar (Dashboard State) -->
+    <nav class="main-nav">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="new_logo.png" alt="Winners Logo" class="brand-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block'">
+                <span class="logo-text" style="display:none;"><i class="fa-solid fa-graduation-cap"></i> Winners<span>LMS</span></span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="courses.html">Browse Courses</a></li>
+                <li><a href="profile.html" class="active">My Profile</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div style="display: flex; align-items: center; gap: 1rem; cursor: pointer;">
+                    <div style="text-align: right;">
+                        <div style="font-weight: 600; font-size: 0.875rem;">Student Demo</div>
+                        <div style="font-size: 0.75rem; color: var(--text-muted);">Settings</div>
+                    </div>
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--primary-color); color: white; display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                        S
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Profile Section -->
+    <section class="section-padding bg-light" style="min-height: 80vh;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Account Settings</h2>
+                <p>Manage your student profile, academic streams, and account security.</p>
+            </div>
+            
+            <div class="dashboard-grid">
+                <!-- Sidebar -->
+                <div class="dashboard-card" style="height: fit-content;">
+                    <div style="text-align: center; margin-bottom: 2rem;">
+                        <div style="width: 100px; height: 100px; border-radius: 50%; background: var(--primary-light); color: white; display: flex; align-items: center; justify-content: center; font-size: 3rem; margin: 0 auto 1rem; object-fit: cover;">
+                            S
+                        </div>
+                        <h3>Student Demo</h3>
+                        <p style="font-size: 0.875rem;">Index No: WEI-2026-4558</p>
+                    </div>
+                    
+                    <ul class="materials-list">
+                        <li><a href="#" style="color:var(--primary-color); font-weight:600;"><i class="fa-solid fa-user"></i> Personal Details</a></li>
+                        <li><a href="#"><i class="fa-solid fa-lock"></i> Security & Password</a></li>
+                        <li><a href="#"><i class="fa-solid fa-credit-card"></i> Payment History</a></li>
+                        <li><a href="#"><i class="fa-solid fa-bell"></i> Notifications</a></li>
+                        <li><a href="#" style="color:#ef4444;"><i class="fa-solid fa-right-from-bracket"></i> Sign Out</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Main Form -->
+                <div class="dashboard-card">
+                    <h3 style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem;">Personal Information</h3>
+                    
+                    <form onsubmit="event.preventDefault(); alert('Profile updated successfully!');">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <label style="display:block; font-weight:600; margin-bottom:0.5rem;">First Name</label>
+                                <input type="text" value="Student" style="width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--border-color); border-radius: 8px;">
+                            </div>
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <label style="display:block; font-weight:600; margin-bottom:0.5rem;">Last Name</label>
+                                <input type="text" value="Demo" style="width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--border-color); border-radius: 8px;">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group" style="margin-bottom: 1.5rem;">
+                            <label style="display:block; font-weight:600; margin-bottom:0.5rem;">Email Address</label>
+                            <input type="email" value="student@example.com" style="width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--border-color); border-radius: 8px;" disabled>
+                            <small style="color:var(--text-muted); display:block; margin-top:0.25rem;">Email linked to your LMS registration cannot be changed.</small>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 1.5rem;">
+                            <label style="display:block; font-weight:600; margin-bottom:0.5rem;">Phone Number</label>
+                            <input type="tel" value="+94 77 123 4567" style="width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--border-color); border-radius: 8px;">
+                        </div>
+                        
+                        <div class="form-group" style="margin-bottom: 2rem;">
+                            <label style="display:block; font-weight:600; margin-bottom:0.5rem;">Academic Stream (Year)</label>
+                            <select style="width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--border-color); border-radius: 8px;">
+                                <option value="ol_2026">O/L Batch 2026</option>
+                                <option value="ol_2027">O/L Batch 2027</option>
+                                <option value="al_science" selected>A/L Science Stream (2028)</option>
+                                <option value="al_commerce">A/L Commerce Stream (2028)</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="padding: 0.75rem 2rem;">Save Changes</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom" style="background:var(--primary-color); padding: 2rem 0; color:white;">
+            <div class="container">
+                <p>&copy; 2026 Winners Educational Institute. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
